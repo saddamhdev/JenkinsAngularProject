@@ -88,7 +88,7 @@ import {
   provideNetlifyLoader,
   registerLocaleData,
   setRootDomAdapter
-} from "./chunk-3QDLUADA.js";
+} from "./chunk-4JGXRVRH.js";
 import {
   DOCUMENT,
   PLATFORM_BROWSER_ID,
@@ -97,10 +97,11 @@ import {
   isPlatformBrowser,
   isPlatformServer,
   parseCookieValue
-} from "./chunk-2EPI6YPD.js";
+} from "./chunk-MJGQD2AB.js";
 import {
   IMAGE_CONFIG
-} from "./chunk-YWNTH3TK.js";
+} from "./chunk-I45G7NBM.js";
+import "./chunk-AQYIT73X.js";
 import "./chunk-YHCV7DAQ.js";
 export {
   APP_BASE_HREF,
